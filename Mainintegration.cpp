@@ -4,12 +4,12 @@
 #include <fcntl.h>
 #include <termios.h>
 #include <unistd.h>
-#include "../TicTacToe version 6-12-2026 21.01/TicTacToe/TicTacToe.h"
-#include "OLED_Abdullah/OLED_Abdullah.h"
+#include "TicTacToe.h"
+#include "OLED_Abdullah.h"
 #include <chrono>
 #include <cstdlib>
-#include "../Memory Game (2) version 09-12-2026 18.28/Memory Game/MemoryGame.h"
-#include "../Math Game/MathGame.h"
+#include "MemoryGame.h"
+#include "MathGame.h"
 const char KEYS[] = "0123456789ABCD*#";
 
 int openSerial(const char* port)
